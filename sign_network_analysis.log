@@ -1,0 +1,83 @@
+2026-05-20 10:24:37,606 INFO 📋 Loading signs from unique_signs.txt...
+2026-05-20 10:24:37,607 INFO ✅ Loaded 191 signs from unique_signs.txt
+2026-05-20 10:24:37,690 INFO Processed 100 matching tablets...
+2026-05-20 10:24:37,729 INFO Processed 200 matching tablets...
+2026-05-20 10:24:37,766 INFO Processed 300 matching tablets...
+2026-05-20 10:24:37,802 INFO Processed 400 matching tablets...
+2026-05-20 10:24:37,833 INFO Processed 500 matching tablets...
+2026-05-20 10:24:37,859 INFO Processed 600 matching tablets...
+2026-05-20 10:24:37,886 INFO Processed 700 matching tablets...
+2026-05-20 10:24:37,915 INFO Processed 800 matching tablets...
+2026-05-20 10:24:37,942 INFO Processed 900 matching tablets...
+2026-05-20 10:24:37,969 INFO Processed 1000 matching tablets...
+2026-05-20 10:24:37,993 INFO Processed 1100 matching tablets...
+2026-05-20 10:24:38,023 INFO Processed 1200 matching tablets...
+2026-05-20 10:24:38,048 INFO ✅ Processed 1288 tablets with matching signs
+2026-05-20 10:24:38,048 INFO    Filtered out 293 tablets without matching signs
+2026-05-20 10:24:38,048 INFO    Found 191 signs from the input list
+2026-05-20 10:24:38,052 INFO Processed 10000 sign pairs...
+2026-05-20 10:24:38,054 INFO ✅ No self-loops detected in the graph.
+2026-05-20 10:24:38,054 INFO ✅ Done. Nodes: 191, Edges: 2213
+2026-05-20 10:24:38,054 INFO 📊 Calculating closeness centrality...
+2026-05-20 10:24:38,143 INFO 🏆 Top 10 signs by closeness centrality:
+2026-05-20 10:24:38,143 INFO  1. M342       - Closeness: 0.501548
+2026-05-20 10:24:38,143 INFO  2. M417~E     - Closeness: 0.500077
+2026-05-20 10:24:38,143 INFO  3. M210       - Closeness: 0.500077
+2026-05-20 10:24:38,143 INFO  4. M126       - Closeness: 0.498615
+2026-05-20 10:24:38,143 INFO  5. M328~B     - Closeness: 0.492851
+2026-05-20 10:24:38,143 INFO  6. M136~H     - Closeness: 0.490018
+2026-05-20 10:24:38,143 INFO  7. M286       - Closeness: 0.487218
+2026-05-20 10:24:38,143 INFO  8. M383       - Closeness: 0.484450
+2026-05-20 10:24:38,143 INFO  9. M210~G     - Closeness: 0.481713
+2026-05-20 10:24:38,143 INFO 10. M125       - Closeness: 0.480356
+2026-05-20 10:24:38,143 INFO 📊 Calculating other centrality measures...
+2026-05-20 10:24:38,314 INFO 🏆 Top 10 signs by degree centrality:
+2026-05-20 10:24:38,314 INFO  1. M288       - Degree: 0.636842
+2026-05-20 10:24:38,314 INFO  2. M388       - Degree: 0.600000
+2026-05-20 10:24:38,314 INFO  3. M054       - Degree: 0.505263
+2026-05-20 10:24:38,314 INFO  4. M009       - Degree: 0.505263
+2026-05-20 10:24:38,314 INFO  5. M387       - Degree: 0.500000
+2026-05-20 10:24:38,314 INFO  6. M124       - Degree: 0.489474
+2026-05-20 10:24:38,314 INFO  7. M157       - Degree: 0.484211
+2026-05-20 10:24:38,314 INFO  8. M371       - Degree: 0.478947
+2026-05-20 10:24:38,314 INFO  9. M305       - Degree: 0.436842
+2026-05-20 10:24:38,314 INFO 10. M365       - Degree: 0.431579
+2026-05-20 10:24:38,314 INFO 🏆 Top 10 signs by betweenness centrality:
+2026-05-20 10:24:38,314 INFO  1. M288       - Betweenness: 0.115358
+2026-05-20 10:24:38,314 INFO  2. M388       - Betweenness: 0.037590
+2026-05-20 10:24:38,314 INFO  3. M124       - Betweenness: 0.035526
+2026-05-20 10:24:38,314 INFO  4. M376       - Betweenness: 0.033937
+2026-05-20 10:24:38,314 INFO  5. M157~A     - Betweenness: 0.033892
+2026-05-20 10:24:38,314 INFO  6. M305       - Betweenness: 0.029244
+2026-05-20 10:24:38,315 INFO  7. M387       - Betweenness: 0.029086
+2026-05-20 10:24:38,315 INFO  8. M365       - Betweenness: 0.027415
+2026-05-20 10:24:38,315 INFO  9. M009       - Betweenness: 0.027100
+2026-05-20 10:24:38,315 INFO 10. M328~B     - Betweenness: 0.026086
+2026-05-20 10:24:38,315 INFO 🏆 Top 10 signs by eigenvector centrality:
+2026-05-20 10:24:38,315 INFO  1. M388       - Eigenvector: 0.469894
+2026-05-20 10:24:38,315 INFO  2. M288       - Eigenvector: 0.409130
+2026-05-20 10:24:38,315 INFO  3. M371       - Eigenvector: 0.329542
+2026-05-20 10:24:38,315 INFO  4. M157       - Eigenvector: 0.310959
+2026-05-20 10:24:38,315 INFO  5. M009       - Eigenvector: 0.241141
+2026-05-20 10:24:38,315 INFO  6. M124       - Eigenvector: 0.240866
+2026-05-20 10:24:38,316 INFO  7. M387       - Eigenvector: 0.236266
+2026-05-20 10:24:38,316 INFO  8. M054       - Eigenvector: 0.202945
+2026-05-20 10:24:38,316 INFO  9. M057       - Eigenvector: 0.168099
+2026-05-20 10:24:38,316 INFO 10. M219       - Eigenvector: 0.156643
+2026-05-20 10:24:38,316 INFO 📈 Creating visualizations...
+2026-05-20 10:24:39,047 INFO 📁 Centrality distribution plot saved as 'sign_centrality_distributions.png'
+2026-05-20 10:24:41,973 INFO 🌐 Creating network visualization with top 50 most central signs...
+2026-05-20 10:24:42,988 INFO 📁 Network visualization saved as 'sign_network_centrality.png'
+2026-05-20 10:24:45,381 INFO 💾 Saving centrality results to sign_centrality_analysis.csv...
+2026-05-20 10:24:45,403 INFO ✅ Centrality results saved to sign_centrality_analysis.csv
+2026-05-20 10:24:45,403 INFO 🌍 Exporting network for Gephi to sign_network_for_gephi.gexf...
+2026-05-20 10:24:45,424 INFO ✅ Network exported for Gephi to sign_network_for_gephi.gexf
+2026-05-20 10:24:45,424 INFO 💡 Open in Gephi to visualize and analyze the network with centrality measures as node attributes.
+2026-05-20 10:24:45,424 INFO 📋 Summary Statistics:
+2026-05-20 10:24:45,424 INFO    Number of signs: 191
+2026-05-20 10:24:45,425 INFO    Number of connections: 2213
+2026-05-20 10:24:45,425 INFO    Average closeness centrality: 0.386865
+2026-05-20 10:24:45,425 INFO    Std deviation of closeness centrality: 0.106794
+2026-05-20 10:24:45,425 INFO    Max closeness centrality: 0.501548
+2026-05-20 10:24:45,425 INFO    Min closeness centrality: 0.000000
+2026-05-20 10:24:45,425 INFO 🎉 Sign network analysis complete!

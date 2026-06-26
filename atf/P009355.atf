@@ -1,0 +1,18 @@
+&P009355 = MDP 31, 015 
+#atf: lang qpc 
+@tablet 
+@obverse 
+1. M157 , 
+# header 
+2. M305 M033~c# M270~d# , 2(N01) 
+3. |M036+1(N30D)| , 1(N14) 
+4. M387~ca |M036+1(N30C)| , 2(N14) 
+5. M305 M387~ha |M036+1(N30C)| , 2(N14) 
+6. M340 M054# M265~2# , 2(N01)# 
+7. [x] |M036+1(N30D)| , 6(N01) 
+@reverse 
+$ blank 
+$ seal 1 
+# seal 1 = PES0986 
+@top 
+1. 1(N01) 

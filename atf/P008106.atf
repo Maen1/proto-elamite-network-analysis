@@ -1,0 +1,22 @@
+&P008106 = MDP 06, 317 
+#atf: lang qpc 
+@tablet 
+@obverse 
+1. M157 , 
+# header 
+#tr.en: ... 
+2. M005~a M257~d M348 M346 , 9(N14) 8(N01) 
+#tr.en: ...’s ewes: 98, 
+3. M263~1 M295~da x , 5(N14) 1(N01) 
+#tr.en: ...’s: 51, 
+4. |M218+M320|# x M001 , 9(N14) 
+#tr.en: ...’s: 90 
+5. M009#? [...] , [3(N14) 4(N01)] 
+#tr.en: ...’s: 34 
+6. M136~a#? M005~a , 2(N14) 
+#tr.en: ...’s: 20; 
+@reverse 
+1. M346 , 2(N23) 9(N14) 3(N01) 
+#tr.en: (total) ewes: 293. 
+# calculation: 98 + 51 + 90 + 34 + 20 = 293 
+$ blank space 
